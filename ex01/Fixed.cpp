@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/08 18:50:44 by asauvage          #+#    #+#             */
-/*   Updated: 2026/07/08 19:18:08 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/07/09 13:19:15 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,12 @@ Fixed::Fixed ( void ): value_(0) {
 }
 
 Fixed::Fixed ( int nb ): value_(nb << nb_fractional_bits_) {
-	std::cout << "Default constructor called\n";
+	std::cout << "Int constructor called\n";
 	return ;
 }
 
 Fixed::Fixed ( float nb ): value_(roundf(nb * ( 1 << nb_fractional_bits_))) {
-	std::cout << "Default constructor called\n";
+	std::cout << "Float constructor called\n";
 	return ;
 }
 
@@ -39,7 +39,6 @@ Fixed::Fixed ( const Fixed& obj) {
 }
 
 int	Fixed::getRawBits ( void ) const {
-	std::cout << "getRawBits member function called\n";
 	return value_;
 }
 
