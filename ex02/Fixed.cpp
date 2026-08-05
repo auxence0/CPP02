@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/09 13:25:33 by asauvage          #+#    #+#             */
-/*   Updated: 2026/07/09 17:23:01 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/07/21 12:35:40 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,18 +86,18 @@ bool	Fixed::operator!=(const Fixed& rhs) {
 Fixed	Fixed::operator+(const Fixed& rhs) {
 	Fixed	res;
 
-	long long	tmp = (long long)this->value_ + rhs.value_;
+	int	tmp = this->value_ + rhs.value_;
 
-	res.setRawBits(tmp >> nb_fractional_bits_);
+	res.setRawBits(tmp);
 	return res;
 }
 
 Fixed	Fixed::operator-(const Fixed& rhs) {
 	Fixed	res;
 
-	long long	tmp = (long long)this->value_ - rhs.value_;
+	int	tmp = this->value_ - rhs.value_;
 
-	res.setRawBits(tmp >> nb_fractional_bits_);
+	res.setRawBits(tmp);
 	return res;
 }
 
@@ -113,9 +113,9 @@ Fixed	Fixed::operator*(const Fixed& rhs) {
 Fixed	Fixed::operator/(const Fixed& rhs) {
 	Fixed	res;
 
-	long long	tmp = (long long)this->value_ / rhs.value_;
+	long long	tmp = ((long long)this->value_ << nb_fractional_bits_) / rhs.value_;
 
-	res.setRawBits(tmp >> nb_fractional_bits_);
+	res.setRawBits(tmp);
 	return res;
 }
 

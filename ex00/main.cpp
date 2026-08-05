@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/08 17:53:56 by asauvage          #+#    #+#             */
-/*   Updated: 2026/07/09 15:24:34 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/07/21 12:06:13 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,6 @@ int main( void ) {
 	Fixed b( a );
 	Fixed c;
 
-	b.setRawBits(56);
 	c = b;
 
 	std::cout << a.getRawBits() << std::endl;
