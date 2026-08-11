@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/09 16:46:43 by asauvage          #+#    #+#             */
-/*   Updated: 2026/07/21 12:29:20 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/08/11 17:45:07 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int main( void ) {
 	Fixed a;
-	Fixed const b( Fixed( 5.05f ) / Fixed( 2 ) );
+	Fixed const b( Fixed( 5.05f ) * Fixed( 2 ) );
 	
 	std::cout << a << std::endl;
 	std::cout << ++a << std::endl;

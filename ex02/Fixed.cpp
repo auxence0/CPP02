@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/09 13:25:33 by asauvage          #+#    #+#             */
-/*   Updated: 2026/07/21 12:35:40 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/08/11 17:54:24 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,31 +59,31 @@ std::ostream&	operator<<(std::ostream& out, const Fixed& rhs) {
 	return out;
 }
 
-bool	Fixed::operator<(const Fixed& rhs) {
+bool	Fixed::operator<(const Fixed& rhs) const {
 	return (this->value_ < rhs.value_);
 }
 
-bool	Fixed::operator>(const Fixed& rhs) {
+bool	Fixed::operator>(const Fixed& rhs) const {
 	return (this->value_ > rhs.value_);
 }
 
-bool	Fixed::operator<=(const Fixed& rhs) {
+bool	Fixed::operator<=(const Fixed& rhs) const {
 	return (this->value_ <= rhs.value_);
 }
 
-bool	Fixed::operator>=(const Fixed& rhs) {
+bool	Fixed::operator>=(const Fixed& rhs) const {
 	return (this->value_ >= rhs.value_);
 }
 
-bool	Fixed::operator==(const Fixed& rhs) {
+bool	Fixed::operator==(const Fixed& rhs) const {
 	return (this->value_ == rhs.value_);
 }
 
-bool	Fixed::operator!=(const Fixed& rhs) {
+bool	Fixed::operator!=(const Fixed& rhs) const {
 	return (this->value_ != rhs.value_);
 }
 
-Fixed	Fixed::operator+(const Fixed& rhs) {
+Fixed	Fixed::operator+(const Fixed& rhs) const {
 	Fixed	res;
 
 	int	tmp = this->value_ + rhs.value_;
@@ -92,7 +92,7 @@ Fixed	Fixed::operator+(const Fixed& rhs) {
 	return res;
 }
 
-Fixed	Fixed::operator-(const Fixed& rhs) {
+Fixed	Fixed::operator-(const Fixed& rhs) const {
 	Fixed	res;
 
 	int	tmp = this->value_ - rhs.value_;
@@ -101,7 +101,7 @@ Fixed	Fixed::operator-(const Fixed& rhs) {
 	return res;
 }
 
-Fixed	Fixed::operator*(const Fixed& rhs) {
+Fixed	Fixed::operator*(const Fixed& rhs) const {
 	Fixed	res;
 
 	long long	tmp = (long long)this->value_ * rhs.value_;
@@ -110,7 +110,7 @@ Fixed	Fixed::operator*(const Fixed& rhs) {
 	return res;
 }
 
-Fixed	Fixed::operator/(const Fixed& rhs) {
+Fixed	Fixed::operator/(const Fixed& rhs) const {
 	Fixed	res;
 
 	long long	tmp = ((long long)this->value_ << nb_fractional_bits_) / rhs.value_;

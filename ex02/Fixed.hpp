@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/09 13:25:44 by asauvage          #+#    #+#             */
-/*   Updated: 2026/07/09 17:22:13 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/08/11 17:54:04 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,16 +24,16 @@ class	Fixed {
 		Fixed( const Fixed& obj );
 		~Fixed();
 		Fixed&			operator=( const Fixed& rhs );
-		bool			operator<( const Fixed& rhs );
-		bool			operator>( const Fixed& rhs );
-		bool			operator<=( const Fixed& rhs );
-		bool			operator>=( const Fixed& rhs );
-		bool			operator==( const Fixed& rhs );
-		bool			operator!=( const Fixed& rhs );
-		Fixed			operator+( const Fixed& rhs );
-		Fixed			operator-( const Fixed& rhs );
-		Fixed			operator*( const Fixed& rhs );
-		Fixed			operator/( const Fixed& rhs );
+		bool			operator<( const Fixed& rhs ) const ;
+		bool			operator>( const Fixed& rhs )const ;
+		bool			operator<=( const Fixed& rhs )const ;
+		bool			operator>=( const Fixed& rhs )const ;
+		bool			operator==( const Fixed& rhs )const ;
+		bool			operator!=( const Fixed& rhs )const ;
+		Fixed			operator+( const Fixed& rhs )const ;
+		Fixed			operator-( const Fixed& rhs )const ;
+		Fixed			operator*( const Fixed& rhs )const ;
+		Fixed			operator/( const Fixed& rhs )const ;
 		Fixed&			operator++( void );
 		Fixed			operator++( int );
 		Fixed&			operator--( void );
