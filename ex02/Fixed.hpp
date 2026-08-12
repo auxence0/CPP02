@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/09 13:25:44 by asauvage          #+#    #+#             */
-/*   Updated: 2026/08/11 17:54:04 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/08/12 11:34:42 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ class	Fixed {
 		Fixed&			operator--( void );
 		Fixed			operator--( int );
 		int				getRawBits( void ) const;
-		void			setRawBits( int const raw );
+		void			setRawBits( const int raw );
 		float			toFloat( void ) const;
 		int				toInt( void ) const;
 		static	Fixed&			min ( Fixed& a, Fixed& b );

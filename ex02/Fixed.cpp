@@ -6,7 +6,7 @@
 /*   By: asauvage <asauvage@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/09 13:25:33 by asauvage          #+#    #+#             */
-/*   Updated: 2026/08/11 17:54:24 by asauvage         ###   ########.fr       */
+/*   Updated: 2026/08/12 11:34:53 by asauvage         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,7 @@ int	Fixed::getRawBits ( void ) const {
 	return value_;
 }
 
-void	Fixed::setRawBits ( int const raw ) {
+void	Fixed::setRawBits ( const int raw ) {
 	value_ = raw;
 }
 
